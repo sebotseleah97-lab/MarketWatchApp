@@ -1,0 +1,26 @@
+﻿@page
+@model StockMarketTracker.Pages.FoodListModel
+
+<h2>Fruits and Vegetables</h2>
+
+<h3>Vegetables</h3>
+<ul>
+    @foreach (var veg in Model.Items)
+    {
+        if (veg.Type == "Vegetable")
+        {
+            <li>@veg.Name</li>
+        }
+    }
+</ul>
+
+<h3>Fruits</h3>
+<ul>
+    @foreach (var fruit in Model.Items)
+    {
+        if (fruit.Type == "Fruit")
+        {
+            <li>@fruit.Name</li>
+        }
+    }
+</ul>
